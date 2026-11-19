@@ -20,7 +20,6 @@ router.post("/login.html", async (req, res) => {
     }
 })
 
-
 router.get("/", (req, res) => {
     res.sendFile(path.join(__dirname, "..", "views", "index.html"));
 })
@@ -28,27 +27,8 @@ router.get("/index.html", (req, res) => {
     res.sendFile(path.join(__dirname, "..", "views", "index.html"));
 })
 
-router.get("/grades.html", (req, res) => {
-    res.sendFile(path.join(__dirname, "..", "views", "grades.html"));
-})
-
-router.get("/testscores.html", (req, res) => {
-    res.sendFile(path.join(__dirname, "..", "views", "testscores.html"));
-})
-
-router.get("/supplies.html", (req, res) => {
-    res.sendFile(path.join(__dirname, "..", "views", "supplies.html"));
-})
-
-router.get("/xmans.html", (req, res) => {
-    res.sendFile(path.join(__dirname, "..", "views", "xmans.html"));
-})
-
-
-
 router.get("/doodpool.html", (req, res) => {
     res.sendFile(path.join(__dirname, "..", "views", "doodpool.html"));
 })
-
 
 module.exports = router;

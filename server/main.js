@@ -26,6 +26,7 @@ app.use("/data", express.static(path.join(__dirname, "..", "data")))
 
 // Routers
 app.use("/", require("./../routes/root"))
+app.use("/options", require("./../routes/options"))
 app.use("/data", require("./../routes/data"))
 
 // 404
