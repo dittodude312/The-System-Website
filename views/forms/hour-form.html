@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Mission Hours</title>
+    <link rel="stylesheet" href="../css/form.css">
+</head>
+<body>
+    <a id="return" href="../options/xmans.html">Back to website</a>
+    <header>
+        <h1>Hour Logging Form</h1>
+    </header>
+    <main>
+        <form action="requestHours" method="post" id="formBody" onsubmit="return valid()">           
+            <div class="SAQContainer">
+                <label for="firstName">First Name:</label><input name="first" id="firstName">
+            </div>
+            <div class="SAQContainer">
+                <label for="lastName">Last Name:</label><input name="last" id="lastName">
+            </div>
+            <div class="SAQContainer">
+                <label for="nickname">Nickname:</label><input name="nick" id="nickname">
+            </div>
+            <hr>
+            <div class="SAQContainer">
+                <label for="missionDate">Mission Date:</label><input name="date" id="missionDate" type="date">
+            </div>
+            <div class="SAQContainer">
+                <label for="hoursReq">Hours Requested:</label><input name="hours" id="hoursReq" type="number" max="24" min="1">
+            </div>
+            <div class="LEQContainer">
+                <label for="description">Mission Description:</label>
+                <textarea name="desc" id="description"></textarea>
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+    <script>
+        function valid(){
+            let a = true;
+
+            document.querySelectorAll("#formBody input").forEach(element => {
+                if(element.value === ""){
+                    a = false;
+                }
+            })
+            document.querySelectorAll("#formBody textarea").forEach(element => {
+                if(element.value === ""){
+                    a = false;
+                }
+            })
+
+            if(!a){
+                window.alert("All fields must be filled in.");
+            }
+            return a;
+        }
+    </script>
+</body>
+</html>

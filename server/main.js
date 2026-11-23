@@ -16,6 +16,7 @@ app.use(express.json());
 app.use(cors({
     origin: [`http://localhost:5500`, `http://127.0.0.1:5500`, `http://192.168.1.16:3000`, `http://localhost:3000`]
 }))
+app.use(express.urlencoded({ extended: true }))
 app.use("/data/users.json", (req, res, next) => {
     res.send("noob");
 })
@@ -27,6 +28,7 @@ app.use("/data", express.static(path.join(__dirname, "..", "data")))
 // Routers
 app.use("/", require("./../routes/root"))
 app.use("/options", require("./../routes/options"))
+app.use("/forms", require("./../routes/forms"))
 app.use("/data", require("./../routes/data"))
 
 // 404
