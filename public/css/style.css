@@ -1,5 +1,10 @@
 *{
     box-sizing: border-box;
+    &::selection{
+        text-shadow: 1px 1px 0px red;
+        color: yellow;
+        background-color: black;
+    }
 }
 
 body{
@@ -69,7 +74,14 @@ main{
 }
 .container h3{
     margin-top: 5px;
+    margin-bottom: 5px;
     cursor: default;
+}
+.container h2{
+    cursor: default;
+}
+.container p{
+    margin-top: 13px;
 }
 .container a{
     color: black;

@@ -31,4 +31,9 @@ router.get("/doodpool.html", (req, res) => {
     res.sendFile(path.join(__dirname, "..", "views", "doodpool.html"));
 })
 
+router.get("/profile/index.html", (req, res) => {
+    res.sendFile(path.join(__dirname, "..", "views", "profile", "index.html"))
+})
+
+
 module.exports = router;
