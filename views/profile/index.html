@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The System | Profile</title>
     <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .number{
+            color: red;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -24,16 +30,16 @@
             <h2><span id="nickname">nicknull</span> (<span id="name">kn ull</span>)</h2>
             <h3 id="username">userknull</h3>
             <p>
-                Hours this month: <br>
-                Missions this month: <br>
-                All time hours: <br>
-                All time missions: <br>
+                Hours this month: <span id="monthHours" class="number"></span><br>
+                Missions this month: <span id="monthMissions" class="number"></span><br>
+                All time hours: <span id="alltimeHours" class="number"></span><br>
+                All time missions: <span id="alltimeMissions" class="number"></span><br>
             </p>
         </div>
     </main>
         <footer>
         <h4>footer</h4>
     </footer>
-    <script src="../scripts/profile.js" type="module"></script>
+    <script src="../scripts/profilehome.js" type="module"></script>
 </body>
 </html>

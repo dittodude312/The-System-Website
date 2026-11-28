@@ -30,6 +30,7 @@ app.use("/", require("./../routes/root"))
 app.use("/options", require("./../routes/options"))
 app.use("/forms", require("./../routes/forms"))
 app.use("/data", require("./../routes/data"))
+app.use("/profile", require("./../routes/profile"))
 
 // 404
 app.get("/*e", (req, res, next) => {
